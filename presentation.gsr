@@ -1,0 +1,244 @@
+
+Sinusoidal 498#G Sinusoidal
+>0.0.0.0<3:16
+>1.0.0.0<0
+>2.0.0.0<3:17
+
+https://github.com/brummer10/Fluida.lv2 625#Fluida
+>0.0.0.0<3:21
+[-:<https://github.com/brummer10/Fluida.lv2>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/brummer10/Fluida.lv2> ;
+	state:state [
+		atom:Path "/home/gndl/son/soundfont/CrisisGeneralMidi3.01.sf2" ;
+		<https://github.com/brummer10/Fluida.lv2#instrument> "7"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_level> "0.69999999"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_width> "10.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_damp> "0.40000001"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_size> "0.60000002"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_on> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_type> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_depth> "3.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_speed> "0.30000001"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_lev> "3.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_voices> "3"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_on> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel_pressure> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel_list> [
+			a atom:Vector ;
+			atom:childType atom:Int ;
+			rdf:value (
+				"7"^^xsd:int
+				"1"^^xsd:int
+				"2"^^xsd:int
+				"3"^^xsd:int
+				"4"^^xsd:int
+				"5"^^xsd:int
+				"6"^^xsd:int
+				"7"^^xsd:int
+				"8"^^xsd:int
+				"206"^^xsd:int
+				"10"^^xsd:int
+				"11"^^xsd:int
+				"12"^^xsd:int
+				"13"^^xsd:int
+				"14"^^xsd:int
+				"15"^^xsd:int
+			)
+		] ;
+		<https://github.com/brummer10/Fluida.lv2#gain> "0.2"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#tuning> "0.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#finetuning> "440.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#midicc> [
+			a atom:Vector ;
+			atom:childType atom:Int ;
+			rdf:value (
+				"0"^^xsd:int
+				"0"^^xsd:int
+				"0"^^xsd:int
+				"0"^^xsd:int
+			)
+		] ;
+		<https://github.com/brummer10/Fluida.lv2#velocity> "64"^^xsd:int
+	] .
+:-]
+
+Sinusoidal 490#G Sinusoidal
+>0.0.0.0<3:13
+>1.0.0.0<0
+>2.0.0.0<3:14
+
+Sinusoidal 444#G Sinusoidal
+>0.0.0.0<3:10
+>1.0.0.0<0
+>2.0.0.0<3:11
+
+Round 436#G Round
+>0.0.0.0<3:1
+>1.0.0.0<0
+>2.0.0.0<3:2
+
+Parabolic 482#G Parabolic
+>0.0.0.0<3:7
+>1.0.0.0<0
+>2.0.0.0<3:8
+
+Sinusoidal 506#G Sinusoidal
+>0.0.0.0<3:19
+>1.0.0.0<0
+>2.0.0.0<3:20
+
+http://guitarix.sourceforge.net/plugins/gx_w20#w20 153#Gx w20
+>0.0.0.0<1
+>1.0.0.0<0.9011976
+>2.0.0.0<59:1
+[-:<http://guitarix.sourceforge.net/plugins/gx_w20#w20>
+	a pset:Preset ;
+	lv2:appliesTo <http://guitarix.sourceforge.net/plugins/gx_w20#w20> .
+:-]
+
+http://guitarix.sourceforge.net/plugins/gx_cabinet#CABINET 333#GxCabinet
+>0.0.0.0<1
+>1.0.0.0<9.161676
+>2.0.0.0<0
+>3.0.0.0<0
+>5.0.0.0<59:4
+>6.0.0.0<1
+[-:<http://guitarix.sourceforge.net/plugins/gx_cabinet#CABINET>
+	a pset:Preset ;
+	lv2:appliesTo <http://guitarix.sourceforge.net/plugins/gx_cabinet#CABINET> .
+:-]
+
+http://guitarix.sourceforge.net/plugins/gxmetal_head#metal_head 247#GxMetalHead
+>0.0.0.0<0.5
+>1.0.0.0<0.9730539
+>2.0.0.0<14.97006
+>3.0.0.0<11.257485
+>4.0.0.0<436:0
+>4.0.0.1<428:0
+>4.0.0.2<482:0
+>4.0.0.3<444:0
+>4.0.0.4<490:0
+>4.0.0.5<498:0
+>5.0.0.0<0
+[-:<http://guitarix.sourceforge.net/plugins/gxmetal_head#metal_head>
+	a pset:Preset ;
+	lv2:appliesTo <http://guitarix.sourceforge.net/plugins/gxmetal_head#metal_head> .
+:-]
+
+Tseq 3#Tseq 3
+[:beat b1: 360
+
+chord co : 1 3/2 9/4 27/8 81/16 8
+attack ao : 0 .1-.6 .2-.5 .3-.3 .4-.15 .5-.1 
+chord ct : 1 3/2 2 6/5 3 4
+attack at : 0 .1-.8 .2-.6 .3-.4 .4-.3 .5-.2 
+chords co : co-ao
+chords ct : ct-at
+
+hits _ : % 4
+
+hits ho : 0 1 2 3-1 % 4
+pitchs g1 : B2 C#3 D3 = C#3
+pitchs g2 : ?scale=SCL_53ET C3 ^C3 C3 ^^C3 C3 vvC#3 C3 > vC#3 C3 C#3 C4 = C3 C3 ^C3 ^C3 ^^C3 ^^C3 vvC#3 vvC#3 vC#3 vC#3 C#3 C#3 ~ F4
+envelope g : 5ms=1 .2s=.6 .6s=.4 20s=0
+seqout guitar : ?envelope=g ((_ _ _ ho-g1&ct)*2 _ _ _ ho-g2&co) * 100
+
+hits hb : 0-.85 %1
+hits hbe : 0 % 1
+pitchs bass : A1*3 C2 A1 C2*3
+velocities vb : 1 .6 .8 .7
+envelope b : 10ms=1 .1s=.8 .5s=.2 20s=0
+seqout bass : ?envelope=b hb-bass-vb * 4800
+
+pitchs s1 : C4 > E4 < A4*2 G5 A5*2 B5
+seq synth : ho-s1 * 300
+midiout synth : @synth-7
+
+pitchs d1: B1 C2 C#2 D2 D#2 E2 F2 F#2 G2 G#2 A2 A#2 B2 C3 C#3 D3 D#3 E3 F3 F#3 G3
+seq drum: (h1-d1 h2-d1 h3-d1 h4-d1) * 300
+
+midiout drum: @drum-0
+
+hits h1: 0 % 1
+hits h2: 0 0 % 1
+hits h3: 0 0 0 % 1
+hits h4: 0 0 0 0 % 1
+:]
+
+Parabolic 428#G Parabolic
+>0.0.0.0<3:4
+>1.0.0.0<0
+>2.0.0.0<3:5
+
+http://gareus.org/oss/lv2/avldrums#BlackPearlMulti 59#Black Pearl Drumkit Multi
+>0.0.0.0<3:22
+[-:<http://gareus.org/oss/lv2/avldrums#BlackPearlMulti>
+	a pset:Preset ;
+	lv2:appliesTo <http://gareus.org/oss/lv2/avldrums#BlackPearlMulti> .
+:-]
+
+http://guitarix.sourceforge.net/plugins/gxmetal_amp#metal_amp 261#GxMetalAmp
+>0.0.0.0<0.5
+>1.0.0.0<10.5
+>2.0.0.0<16.407187
+>3.0.0.0<7.185629
+>4.0.0.0<247:0
+>5.0.0.0<0
+[-:<http://guitarix.sourceforge.net/plugins/gxmetal_amp#metal_amp>
+	a pset:Preset ;
+	lv2:appliesTo <http://guitarix.sourceforge.net/plugins/gxmetal_amp#metal_amp> .
+:-]
+
+Mixer 1#Mixer 1
+>0.0.0.0<0.31736526
+>1.0.0.0<261:0
+>1.0.1.0<0.2
+>1.0.2.0<1
+>1.0.3.0<1
+>1.1.0.0<506:0
+>1.1.1.0<1
+>1.1.2.0<1
+>1.1.3.0<1
+>1.2.0.0<625:0
+>1.2.1.0<0.2
+>1.2.2.0<1
+>1.2.3.0<1
+>1.3.0.0<153:0
+>1.3.1.0<1
+>1.3.2.0<1
+>1.3.3.0<1
+>1.4.0.0<59:2
+>1.4.1.0<1
+>1.4.2.0<1
+>1.4.3.0<1
+>1.5.0.0<59:3
+>1.5.1.0<1
+>1.5.2.0<1
+>1.5.3.0<1
+>1.6.0.0<333:2
+>1.6.1.0<1
+>1.6.2.0<1
+>1.6.3.0<0
+>1.7.0.0<59:5
+>1.7.1.0<1
+>1.7.2.0<0
+>1.7.3.0<1
+>1.8.0.0<59:6
+>1.8.1.0<1
+>1.8.2.0<1
+>1.8.3.0<0
+>1.9.0.0<59:7
+>1.9.1.0<1
+>1.9.2.0<0
+>1.9.3.0<1
+>1.10.0.0<59:8
+>1.10.1.0<1
+>1.10.2.0<1
+>1.10.3.0<1
+>1.11.0.0<59:9
+>1.11.1.0<1
+>1.11.2.0<1
+>1.11.3.0<1
+
